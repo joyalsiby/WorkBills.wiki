@@ -21,3 +21,4 @@
 - [GitHub Repository](https://github.com/joyalsiby/WorkBills)
 - [Download Latest](https://github.com/joyalsiby/WorkBills/releases/latest)
 - [Changelog](https://github.com/joyalsiby/WorkBills/blob/main/CHANGELOG.md)
+- [Made by Joyal Siby (joyalsiby.com)](https://joyalsiby.com)
