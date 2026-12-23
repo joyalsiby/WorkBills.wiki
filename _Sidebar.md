@@ -17,7 +17,7 @@
 
 ---
 
-- [Docs Website](https://joyalsiby.github.io/WorkBills/)
+- [Docs Website](https://workbills.joyalsiby.com/)
 - [GitHub Repository](https://github.com/joyalsiby/WorkBills)
 - [Download Latest](https://github.com/joyalsiby/WorkBills/releases/latest)
 - [Changelog](https://github.com/joyalsiby/WorkBills/blob/main/CHANGELOG.md)
